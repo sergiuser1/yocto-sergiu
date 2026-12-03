@@ -1,0 +1,26 @@
+# common to all machines
+header:
+  version: 14
+distro: poky
+target: edge-image
+
+repos:
+  poky:
+    url: https://git.yoctoproject.org/poky
+    branch: scarthgap
+    layers:
+      meta:
+      meta-poky:
+  sergiu:
+    layers:
+      meta-sergiu:
+
+local_conf_header:
+  base: |
+    INIT_MANAGER = "systemd"
+    INHERIT += "rm_work"
+  cache: |
+    BB_SIGNATURE_HANDLER = "OEEquivHash"
+    BB_HASHSERVE = "auto"
+    BB_HASHSERVE_UPSTREAM = "wss://hashserv.yoctoproject.org/ws"
+    SSTATE_MIRRORS ?= "file://.* http://cdn.jsdelivr.net/yocto/sstate/all/PATH;downloadfilename=PATH"

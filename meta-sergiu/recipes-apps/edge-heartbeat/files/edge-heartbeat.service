@@ -1,0 +1,11 @@
+[Unit]
+Description=Log uptime/load/mem/temp as JSON every 10s
+
+[Service]
+ExecStart=/usr/bin/edge-heartbeat
+Restart=on-failure
+RestartSec=5
+DynamicUser=yes
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,6 @@
+# debug only: root with empty password
+header:
+  version: 14
+local_conf_header:
+  dev: |
+    EXTRA_IMAGE_FEATURES += "allow-empty-password empty-root-password allow-root-login"

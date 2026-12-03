@@ -1,0 +1,8 @@
+header:
+  version: 14
+overrides:
+  repos:
+    poky:
+      commit: 1397cd85032d1582fa4f2512a3f378d71ca39291
+    meta-raspberrypi:
+      commit: 018d44467c4f09eb63f8ea5e86e85d755250cf89

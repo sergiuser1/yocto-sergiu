@@ -1,0 +1,6 @@
+header:
+  version: 14
+overrides:
+  repos:
+    poky:
+      commit: 1397cd85032d1582fa4f2512a3f378d71ca39291

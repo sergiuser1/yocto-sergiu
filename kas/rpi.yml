@@ -1,0 +1,16 @@
+# untested
+header:
+  version: 14
+  includes:
+    - kas/base.yml
+machine: raspberrypi4-64
+
+repos:
+  meta-raspberrypi:
+    url: https://github.com/agherzan/meta-raspberrypi
+    branch: scarthgap
+
+local_conf_header:
+  rpi: |
+    ENABLE_UART = "1"
+    LICENSE_FLAGS_ACCEPTED += "synaptics-killswitch"
